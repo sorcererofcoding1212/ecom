@@ -1,0 +1,30 @@
+[
+    {
+        "model": "products.category",
+        "pk": 1,
+        "fields": {
+            "category_name": "Electronics"
+        }
+    },
+    {
+        "model": "products.category",
+        "pk": 2,
+        "fields": {
+            "category_name": "Clothing"
+        }
+    },
+    {
+        "model": "products.category",
+        "pk": 3,
+        "fields": {
+            "category_name": "Books"
+        }
+    },
+    {
+        "model": "products.category",
+        "pk": 4,
+        "fields": {
+            "category_name": "Home Appliances"
+        }
+    }
+]

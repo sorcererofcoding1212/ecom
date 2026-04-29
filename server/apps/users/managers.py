@@ -1,0 +1,19 @@
+from django.contrib.auth.models import BaseUserManager
+
+class AccountManager(BaseUserManager):
+    def create_user(self, email, username, first_name, password=None, **extra_fields):
+        if not email:
+            raise ValueError('Email field is required')
+        email = self.normalize_email(email)
+        user = self.model(email=email, first_name=first_name, username=username, **extra_fields)
+        user.set_password(password)
+        user.save(using=self._db)
+        return user
+
+
+    def create_superuser(self, email, username, first_name, password=None, **extra_fields):
+        extra_fields.setdefault('is_staff', True)
+        extra_fields.setdefault('is_superuser', True)
+        extra_fields.setdefault('is_active', True)
+
+        return self.create_user(email, username, first_name, password, **extra_fields)

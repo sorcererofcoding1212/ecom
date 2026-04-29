@@ -1,0 +1,62 @@
+[
+    {
+        "model": "products.product",
+        "pk": 1,
+        "fields": {
+            "product_name": "iPhone 13",
+            "product_desc": "Apple smartphone with A15 chip",
+            "price": 70000,
+            "seller": 1,
+            "category": 1,
+            "product_picture": "https://m.media-amazon.com/images/I/3150P3KQFlL._SY300_SX300_QL70_FMwebp_.jpg"
+        }
+    },
+    {
+        "model": "products.product",
+        "pk": 2,
+        "fields": {
+            "product_name": "Bluetooth Headphones",
+            "product_desc": "Wireless over-ear headphones",
+            "price": 15000,
+            "seller": 1,
+            "category": 1,
+            "product_picture": "https://m.media-amazon.com/images/I/31hAuXMEdVL._SY300_SX300_QL70_FMwebp_.jpg"
+        }
+    },
+    {
+        "model": "products.product",
+        "pk": 3,
+        "fields": {
+            "product_name": "Men T-Shirt",
+            "product_desc": "Cotton casual t-shirt",
+            "price": 800,
+            "seller": 1,
+            "category": 2,
+            "product_picture": "https://m.media-amazon.com/images/I/61w2PG6QNqL._SY741_.jpg"
+        }
+    },
+    {
+        "model": "products.product",
+        "pk": 4,
+        "fields": {
+            "product_name": "Python Programming Book",
+            "product_desc": "Beginner friendly Python book",
+            "price": 600,
+            "seller": 1,
+            "category": 3,
+            "product_picture": "https://m.media-amazon.com/images/I/710xRu01xmL._SY466_.jpg"
+        }
+    },
+    {
+        "model": "products.product",
+        "pk": 5,
+        "fields": {
+            "product_name": "Mixer Grinder",
+            "product_desc": "Kitchen appliance for grinding",
+            "price": 2500,
+            "seller": 1,
+            "category": 4,
+            "product_picture": "https://m.media-amazon.com/images/I/31JdZIHdHaL._SY300_SX300_QL70_FMwebp_.jpg"
+        }
+    }
+]
